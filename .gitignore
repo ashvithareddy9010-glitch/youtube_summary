@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Local databases and AI storage
+database/
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+chroma_db/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+installed_packages.txt
