@@ -84,4 +84,22 @@ The current AI implementation uses locally hosted Ollama models. Cloud deploymen
 
 ## Author
 
-Madhu Sri Ashvitha Gujjula
+Madhu Sri Ashvitha Gujjula 
+
+## 📸 Project Screenshots
+
+### 1. Application Interface
+![Application Interface](Screenshot%202027-01-01%20204021.png)
+
+### 2. Project Output
+![Project Output](Screenshot%202027-01-01%20204411.png)
+
+### 3. Summary and Key Points
+![Summary and Key Points](Screenshot%202027-01-01%20204438.png)
+
+### 4. Interactive Chat
+![Interactive Chat](Screenshot%202027-01-01%20204501.png)
+
+### 5. Additional Application View
+![Application View](Screenshot%202027-01-01%20204519.png)
+
